@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#070808">
+  <meta name="description" content="AI-generated token descriptions on DEX Screener, GMGN, Defined, and Pump.fun.">
+  <title>lockedin.sh — Token descriptions</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;800&display=swap">
+  <link rel="stylesheet" href="./site.css">
+  <script defer src="./showcase.js"></script>
+  <script defer src="./screenshot-viewer.js"></script>
+</head>
+<body>
+  <div class="page">
+    <main>
+      <div class="first-fold">
+        <header class="hero">
+          <h1 class="hero-brand">lockedin.sh</h1>
+          <p class="hero-copy">AI-generated token descriptions on DEX Screener, GMGN, Defined, and Pump.fun.</p>
+        </header>
+
+        <section class="showcase" aria-label="lockedin.sh on supported screeners">
+          <div class="showcase-glow" aria-hidden="true">
+            <span class="glow-far"></span>
+            <span class="glow-mid"></span>
+            <span class="glow-near"></span>
+            <span class="glow-grain"></span>
+          </div>
+
+          <div id="showcase-slides" class="slides" tabindex="0" aria-label="Screenshots">
+            <figure id="dexscreener" data-title="DEX Screener">
+              <button class="slide-open" type="button" aria-label="Enlarge DEX Screener screenshot" aria-haspopup="dialog" aria-controls="screenshot-viewer">
+                <img src="./showcase/dexscreener.webp" width="1440" height="710" draggable="false"
+                  alt="DEX Screener’s table with the lockedin.sh token descriptions column outlined in lime green." fetchpriority="high">
+              </button>
+            </figure>
+            <figure id="gmgn" data-title="GMGN">
+              <button class="slide-open" type="button" aria-label="Enlarge GMGN screenshot" aria-haspopup="dialog" aria-controls="screenshot-viewer">
+                <img src="./showcase/gmgn.webp" width="1440" height="710" draggable="false"
+                  alt="GMGN’s token table with the lockedin.sh descriptions highlighted in the second column." loading="lazy">
+              </button>
+            </figure>
+            <figure id="defined" data-title="Defined">
+              <button class="slide-open" type="button" aria-label="Enlarge Defined screenshot" aria-haspopup="dialog" aria-controls="screenshot-viewer">
+                <img src="./showcase/defined.webp" width="1440" height="710" draggable="false"
+                  alt="Defined’s token table with the lockedin.sh descriptions highlighted immediately after the token column." loading="lazy">
+              </button>
+            </figure>
+          </div>
+
+          <div class="slide-tabs" role="tablist" aria-label="Select screener screenshot">
+            <button type="button" role="tab" aria-selected="true" data-slide="0">DEX Screener</button>
+            <button type="button" role="tab" aria-selected="false" data-slide="1">GMGN</button>
+            <button type="button" role="tab" aria-selected="false" data-slide="2">Defined</button>
+          </div>
+        </section>
+      </div>
+
+      <div class="cta-wrap">
+        <a class="install-link metallic-silver" href="https://example.com" target="_blank" rel="noopener noreferrer">Install Chrome extension</a>
+      </div>
+    </main>
+
+    <footer class="brand-footer">
+      <div class="brand-wordmark-wrap">
+        <div class="brand-wordmark" aria-hidden="true">lockedin</div>
+        <nav class="valley-links" aria-label="Footer links">
+          <a class="valley-link valley-telegram" href="https://t.me/" target="_blank" rel="noopener noreferrer">Telegram</a>
+          <a class="valley-link valley-privacy" href="./privacy/index.html">Privacy policy</a>
+        </nav>
+      </div>
+    </footer>
+  </div>
+
+  <dialog id="screenshot-viewer" class="screenshot-viewer" aria-label="Screenshot preview">
+    <div class="viewer-glow" aria-hidden="true">
+      <span class="glow-far"></span>
+      <span class="glow-mid"></span>
+      <span class="glow-near"></span>
+    </div>
+
+    <div class="viewer-topbar">
+      <div class="viewer-meta" aria-live="polite">
+        <span class="viewer-title">DEX Screener</span>
+        <span class="viewer-counter">1 / 3</span>
+      </div>
+
+      <div class="viewer-actions">
+        <div class="viewer-zoom-group" role="group" aria-label="Zoom controls">
+          <button class="viewer-btn metallic-silver" type="button" data-zoom="out" aria-label="Zoom out">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+            </svg>
+          </button>
+          <span class="viewer-zoom-level" aria-live="polite">100%</span>
+          <button class="viewer-btn metallic-silver" type="button" data-zoom="in" aria-label="Zoom in">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+              <line x1="12" y1="5" x2="12" y2="19"></line>
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+            </svg>
+          </button>
+        </div>
+
+        <button class="viewer-btn viewer-close metallic-silver" type="button" aria-label="Close screenshot" autofocus>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <button class="viewer-btn viewer-nav viewer-nav-prev metallic-silver" type="button" data-nav="-1" aria-label="Previous screenshot">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <polyline points="15 18 9 12 15 6"></polyline>
+      </svg>
+    </button>
+
+    <button class="viewer-btn viewer-nav viewer-nav-next metallic-silver" type="button" data-nav="1" aria-label="Next screenshot">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <polyline points="9 18 15 12 9 6"></polyline>
+      </svg>
+    </button>
+
+    <div class="viewer-viewport">
+      <img class="viewer-image" src="./showcase/dexscreener.webp" alt="" draggable="false">
+    </div>
+
+    <div class="viewer-switcher" role="tablist" aria-label="Switch screenshot">
+      <button type="button" role="tab" aria-selected="true" data-viewer-slide="0">DEX Screener</button>
+      <button type="button" role="tab" aria-selected="false" data-viewer-slide="1">GMGN</button>
+      <button type="button" role="tab" aria-selected="false" data-viewer-slide="2">Defined</button>
+    </div>
+  </dialog>
+</body>
+</html>

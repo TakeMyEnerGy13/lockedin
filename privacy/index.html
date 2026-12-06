@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#09090b">
+<title>Privacy policy · lockedin.sh</title>
+<style>
+  :root {color-scheme: dark; font: 16px/1.6 system-ui, -apple-system, sans-serif; background: #09090b; color: #fafafa}
+  * {box-sizing: border-box}
+  body {display: grid; min-height: 100svh; margin: 0; padding: 32px 20px; place-items: center}
+  main {width: min(100%, 420px); text-align: center}
+  h1 {margin: 0 0 24px; font-size: clamp(36px, 12vw, 80px); font-weight: 700; line-height: 1.05; letter-spacing: -.065em}
+  p {margin: 0 0 12px; color: #a1a1aa}
+  .intro {color: #e4e4e7; font-size: clamp(18px, 4vw, 21px); text-wrap: balance}
+  .status {color: #fafafa}
+  .action {display: grid; width: 100%; min-height: 48px; padding: 10px 16px; place-items: center; border: 1px solid #8e918f; border-radius: 12px; background: #131314; color: #e3e3e3; font: inherit; font-weight: 600; text-decoration: none; cursor: pointer}
+  .action:hover {background: #202124}
+  [role=alert] {padding: 10px 14px; border: 1px solid #27272a; border-radius: 12px; color: #fca5a5; font-size: 14px}
+  footer {display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 20px; margin-top: 32px; font-size: 14px}
+  a {color: #a1a1aa; text-underline-offset: 4px}
+  a:hover {color: #fafafa}
+  :focus-visible {outline: 2px solid #fafafa; outline-offset: 4px}
+  .policy {width: min(100%, 680px); text-align: start}
+  .policy h1 {margin-top: 32px; font-size: clamp(36px, 8vw, 56px)}
+  .policy h2 {margin: 24px 0 8px; font-size: 18px}
+  .policy footer {justify-content: start}
+</style>
+</head>
+<body>
+<main class="policy">
+  <a href="../index.html">lockedin.sh</a>
+  <h1>Privacy policy</h1>
+  <p>lockedin.sh displays short descriptions alongside token rows on DEX Screener, Defined, GMGN and Pump.fun. This policy covers the lockedin.sh Chrome extension, website and API.</p>
+  <h2>Google sign-in and sessions</h2>
+  <p>lockedin.sh uses your Google account identifier and verified email address to authenticate you, display your account in the extension and check your trial. Google sign-in requests the OpenID and email scopes. The extension saves its session key in its private local database and sends it to the lockedin.sh API. The server stores a hash of the key with your account identifier and verified email. The session remains valid until revoked. Signing out in the extension revokes that session. The website uses a separate, secure session cookie that expires after 21 days.</p>
+  <h2>Trial and display settings</h2>
+  <p>lockedin.sh uses a randomly generated browser profile identifier to limit the 14-day trial to one per Google account and browser profile. The site stores this identifier in a secure cookie for up to 400 days, and the extension keeps it in local storage. The trial database stores the account and browser identifiers and the trial dates beyond the end of the trial to prevent repeat trials. Column preferences stay in local extension storage.</p>
+  <h2>Token lookups</h2>
+  <p>On supported sites, lockedin.sh reads public token and pool identifiers from the displayed table or token page. It sends pool identifiers and their chains to the public DEX Screener API to resolve token contracts, then requests descriptions from the lockedin.sh API using the public contract addresses. lockedin.sh sends neither the Google account details nor the session key to DEX Screener. The extension does not access general browsing history, wallets, private keys or payment information.</p>
+  <h2>Service providers and your data</h2>
+  <p>Google provides sign-in, Vercel hosts the application and API, and Neon hosts account session and trial data. DEX Screener provides the public pool lookups. Service providers may process standard network request information, such as IP addresses and request timestamps. lockedin.sh does not sell user data or use it for advertising.</p>
+  <p>lockedin.sh adheres to the Chrome Web Store User Data Policy, including the Limited Use requirements, when handling information received from Google APIs.</p>
+  <p>To request access to or deletion of your account data, use the developer contact on the lockedin.sh Chrome Web Store listing.</p>
+</main>
+</body>
+</html>
